@@ -46,3 +46,6 @@ Data stored in S3, described in Glue Catalog, and queried with Athena. If the sc
 **Which parts are synthetic?** Almost everything - rates, dates, and shutdowns in this CSV are simulated for teaching.
 
 **Can oil decline be attributed to depletion from a short simulated series alone?** No. Too short, and decline could be shutdowns, sensor gaps, or simulation. You need long real history + pressure data to claim depletion.
+
+## GitHUb PR URL
+https://github.com/hussaenakawure-cell/Charlotte-week-12/pull/2/changes/9400eaa5c3593b76abe3b245f4adb2d39b798977g
