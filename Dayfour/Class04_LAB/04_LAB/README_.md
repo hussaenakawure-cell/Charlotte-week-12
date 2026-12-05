@@ -24,4 +24,4 @@ Open `Class4_Energy_EDA_STARTER.ipynb` and Run All. It loads the CSV, audits mis
 If this were real production data on AWS, I would store the raw CSV in S3, keep the notebook reproducible, and not assume extra variables exist. I would only use the variables actually present in the production-only release.
 
 ## GitHub Pull Request URL
-[Paste your PR link here after you create it]
+https://github.com/hussaenakawure-cell/Charlotte-week-12/pull/3
